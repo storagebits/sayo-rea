@@ -68,6 +68,8 @@ usb-rea knows CRCs and XORs; it does not try a word sum, and since every action 
 python sayo_o3c.py --brightness 100 --color ff0000
 ```
 
+![The same O3C, keys glowing bright red after the open driver sent a frame the vendor page never sent](img/red.jpg)
+
 Brightness 100 and pure red are values the vendor page never sent. The frame was built from scratch, the device echoed it back, and the keys went bright red. The frame it builds for the stored settings is byte-identical to the one the vendor page sent.
 
 Changes stay in RAM: unplug the device and it goes back to its saved config.
