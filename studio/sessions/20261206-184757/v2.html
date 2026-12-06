@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Fruit Catcher Arcade</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:radial-gradient(ellipse at center,#2a1450,#0a0418 75%);font-family:"Courier New",monospace;color:#fff;overflow:hidden}
+#cab{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px}
+#marquee{font-size:clamp(16px,3.2vw,28px);font-weight:bold;letter-spacing:.3em;color:#ffe14d;text-shadow:0 0 8px #ff3d9a,0 0 18px #ff3d9a;animation:blink 2.4s infinite}
+@keyframes blink{0%,92%,100%{opacity:1}95%{opacity:.5}}
+#bezel{padding:10px;border-radius:18px;background:linear-gradient(145deg,#444,#111);box-shadow:0 0 0 3px #000,0 0 30px #8a2be2,inset 0 0 8px #000;max-height:calc(100% - 110px);aspect-ratio:4/3;max-width:100%}
+#wrap{position:relative;width:100%;height:100%;border-radius:10px;overflow:hidden;background:#000}
+canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
+#wrap:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);box-shadow:inset 0 0 60px rgba(0,0,0,.7)}
+#legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:12px}
+.k{display:flex;align-items:center;gap:6px;background:#1b0b38;border:1px solid #5b2fa0;border-radius:8px;padding:4px 8px;transition:.08s}
+.k b{background:#ffe14d;color:#000;border-radius:4px;padding:1px 6px;box-shadow:0 2px 0 #a88a00}
+.k.on{background:#ff3d9a;transform:translateY(2px)}
+</style></head><body>
+<div id="cab"><div id="marquee">★ FRUIT CATCHER ★</div>
+<div id="bezel"><div id="wrap"><canvas id="c" width="480" height="360"></canvas></div></div>
+<div id="legend">
+<div class="k" id="k1"><b>1</b>Dash left</div>
+<div class="k" id="k2"><b>2</b>Shield</div>
+<div class="k" id="k3"><b>3</b>Dash right</div>
+<div class="k" id="kn"><b>◐ knob</b>Move ◀ ▶</div></div></div>
+<script>
+const cv=document.getElementById('c'),g=cv.getContext('2d'),W=480,H=360;
+const FR=['🍎','🍊','🍋','🍇','🍓','🍉','🍒'];
+let state='title',score=0,lives=3,best=+(localStorage.getItem('fcBest')||0),t=0,bossAt=30,bossN=0,shield=0,shieldCd=0;
+let bx=W/2,tx=W/2,items=[],parts=[],pops=[],boss=null,combo=0,spawnT=0,shake=0,flash=0,lastT=performance.now(),elapsed=0;
+const stars=Array.from({length:50},()=>({x:Math.random()*W,y:Math.random()*H,s:.2+Math.random()*.8}));
+// ---- audio ----
+let ac=null;
+function A(){if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ac&&ac.state==='suspended')ac.resume();return ac}
+function beep(f,d,type='square',v=.06,sl=0,delay=0){const a=A();if(!a)return;const o=a.createOscillator(),gn=a.createGain(),s=a.currentTime+delay;
+o.type=type;o.frequency.setValueAtTime(f,s);if(sl)o.frequency.exponentialRampToValueAtTime(Math.max(30,f+sl),s+d);
+gn.gain.setValueAtTime(v,s);gn.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(gn).connect(a.destination);o.start(s);o.stop(s+d)}
+const sfx={catch:()=>{beep(660,.07);beep(990,.1,'square',.06,0,.06)},
+bad:()=>beep(200,.3,'sawtooth',.08,-150),miss:()=>beep(300,.25,'triangle',.08,-200),
+shield:()=>beep(400,.25,'square',.06,600),dash:()=>beep(880,.04,'square',.03),
+bossIn:()=>[110,130,110,98].forEach((f,i)=>beep(f,.22,'sawtooth',.09,0,i*.2)),
+bossDown:()=>[523,659,784,1047,1319].forEach((f,i)=>beep(f,.12,'square',.07,0,i*.08)),
+over:()=>[392,330,262,196].forEach((f,i)=>beep(f,.25,'square',.07,0,i*.2)),
+start:()=>[262,330,392,523].forEach((f,i)=>beep(f,.1,'square',.06,0,i*.08))};
+// background bass/arp loop
+let step=0,nextStep=0;
+const bass=[110,110,147,110,131,131,165,131],arp=[330,392,494,392,349,440,523,440];
+function music(){const a=ac;if(!a||state!=='play')return;const sp=boss?.11:.17;
+while(nextStep<a.currentTime+.2){if(nextStep<a.currentTime)nextStep=a.currentTime;const i=step%8;
+const dl=nextStep-a.currentTime;beep(bass[i]*(boss?.75:1),sp*.9,'triangle',.05,0,dl);if(i%2==0)beep(arp[i]*(boss?.75:1),sp*.7,'square',.018,0,dl);
+nextStep+=sp;step++}}
+// ---- input ----
+const held={l:0,r:0};
+function glow(id){const e=document.getElementById(id);e.classList.add('on');setTimeout(()=>e.classList.remove('on'),120)}
+function begin(){A();if(state==='play')return;state='play';score=0;lives=3;t=0;bossAt=30;bossN=0;boss=null;items=[];parts=[];pops=[];shield=0;shieldCd=0;combo=0;bx=tx=W/2;elapsed=0;nextStep=0;step=0;sfx.start()}
+function act(a){A();
+if(state!=='play'){if(a==='1'||a==='2'||a==='3'||a==='key')begin();return}
+if(a==='1'){tx=Math.max(30,tx-110);glow('k1');sfx.dash()}
+else if(a==='3'){tx=Math.min(W-30,tx+110);glow('k3');sfx.dash()}
+else if(a==='2'){glow('k2');if(shieldCd<=0){shield=2;shieldCd=6;sfx.shield()}}
+else if(a==='L'){tx=Math.max(30,tx-34);glow('kn')}
+else if(a==='R'){tx=Math.min(W-30,tx+34);glow('kn')}}
+const map={F13:'1',F16:'2',F17:'3',F18:'L',F19:'R','1':'1','2':'2','3':'3',ArrowLeft:'L',ArrowRight:'R'};
+window.addEventListener('keydown',e=>{if(e.key==='F20'||e.code==='F20')return;
+const a=map[e.key]||map[e.code];if(a){e.preventDefault();act(a)}else if(e.key===' '||e.key==='Enter'){if(state!=='play')begin()}});
+cv.addEventListener('pointerdown',()=>{if(state!=='play')begin()});
+// ---- game ----
+function burst(x,y,col,n=12){for(let i=0;i<n;i++){const a=Math.random()*6.28,s=40+Math.random()*120;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-40,l:.6,c:col})}}
+function pop(x,y,s,c='#ffe14d'){pops.push({x,y,s,l:.8,c})}
+function spawn(){const bad=Math.random()<Math.min(.08+t/400,.22);
+items.push({x:20+Math.random()*(W-40),y:-20,vy:(70+Math.min(t,120)*.8)*(.8+Math.random()*.5),e:bad?'💣':FR[Math.random()*FR.length|0],bad,rot:Math.random()*6,boss:false})}
+function startBoss(){bossN++;const f=['🍍','🥭','🍑'][bossN%3];boss={x:W/2,y:56,dir:1,hp:5+bossN*2,max:5+bossN*2,e:f,drop:0,hit:0,sp:70+bossN*15,in:2};sfx.bossIn();shake=.6;flash=.5}
+function loseLife(){lives--;combo=0;shake=.35;flash=.3;sfx.bad();if(lives<=0){state='over';best=Math.max(best,score);localStorage.setItem('fcBest',best);sfx.over()}}
+function update(dt){
+for(const s of stars){s.y+=s.s*30*dt;if(s.y>H)s.y=0}
+if(state!=='play'){return}
+t+=dt;elapsed+=dt;shieldCd-=dt;shield-=dt;shake=Math.max(0,shake-dt);flash=Math.max(0,flash-dt);
+bx+=(tx-bx)*Math.min(1,dt*16);
+if(t>=bossAt&&!boss){bossAt+=30;startBoss()}
+if(boss){boss.in-=dt;boss.hit=Math.max(0,boss.hit-dt);boss.x+=boss.dir*boss.sp*dt;if(boss.x>W-40){boss.x=W-40;boss.dir=-1}if(boss.x<40){boss.x=40;boss.dir=1}
+if(Math.random()<dt*.6)boss.dir*=-1;
+boss.drop-=dt;if(boss.in<=0&&boss.drop<=0){boss.drop=.75-Math.min(.3,bossN*.05);
+const bad=Math.random()<.3;items.push({x:boss.x,y:boss.y+24,vy:150+bossN*10,e:bad?'💣':'🍍',bad,boss:true,rot:0,v:bad?0:1})}}
+else{spawnT-=dt;if(spawnT<=0){spawn();spawnT=Math.max(.35,1.0-t*.008)}}
+const sm=Math.min(2.5,1+score/500);
+for(const it of items){it.y+=it.vy*sm*dt;it.rot+=dt*3;
+if(it.y>H-52&&it.y<H-18&&Math.abs(it.x-bx)<38&&!it.done){it.done=1;
+if(it.bad){if(shield>0){burst(it.x,it.y,'#6cf');pop(it.x,it.y,'BLOCK','#6cf');sfx.catch()}else loseLife();burst(it.x,it.y,'#f55')}
+else{combo++;const p=10*(1+Math.min(4,combo/5|0));score+=p;pop(it.x,it.y,'+'+p);burst(it.x,it.y,'#ffe14d');sfx.catch();
+if(it.boss){boss.hp--;boss.hit=.3;if(boss.hp<=0){score+=200;pop(boss.x,boss.y,'BOSS DOWN! +200','#6f6');burst(boss.x,boss.y,'#fff',50);sfx.bossDown();boss=null;shake=.5;flash=.4;
+items.forEach(i=>{if(i.boss)i.done=1});if(lives<3)lives++}}}}
+else if(it.y>H+10&&!it.done){it.done=1;if(!it.bad&&!it.boss){combo=0;score=Math.max(0,score-5);sfx.miss();lives-=0;it.missed=1;missCount++;if(missCount>=5){missCount=0;loseLife()}}}}
+items=items.filter(i=>!i.done&&i.y<H+20);
+for(const p of parts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=300*dt;p.l-=dt}parts=parts.filter(p=>p.l>0);
+for(const p of pops){p.y-=40*dt;p.l-=dt}pops=pops.filter(p=>p.l>0);
+music()}
+let missCount=0;
+function txt(s,x,y,sz,col,al='center'){g.font=`bold ${sz}px "Courier New",monospace`;g.textAlign=al;g.fillStyle='#000';g.fillText(s,x+2,y+2);g.fillStyle=col;g.fillText(s,x,y)}
+function draw(){
+g.save();if(shake>0)g.translate((Math.random()-.5)*8*shake,(Math.random()-.5)*8*shake);
+const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,boss?'#3a0a2a':'#150a3a');gr.addColorStop(1,boss?'#6a1030':'#3a1a6a');g.fillStyle=gr;g.fillRect(-10,-10,W+20,H+20);
+g.fillStyle='#fff';for(const s of stars){g.globalAlpha=.3+s.s*.6;g.fillRect(s.x,s.y,s.s>.7?2:1,s.s>.7?2:1)}g.globalAlpha=1;
+// floor grid
+g.strokeStyle='rgba(255,61,154,.35)';g.lineWidth=1;for(let i=0;i<=12;i++){g.beginPath();g.moveTo(W/2+(i-6)*10,H-30);g.lineTo(W/2+(i-6)*60,H);g.stroke()}
+g.fillStyle='#2a0f55';g.fillRect(0,H-30,W,2);
+// HUD
+txt('SCORE '+String(score).padStart(5,'0'),10,24,18,'#ffe14d','left');if(state==='play')txt('SPEED x'+Math.min(2.5,1+score/500).toFixed(1),10,60,12,'#fa6','left');txt('BEST '+String(Math.max(best,score)).padStart(5,'0'),W/2,24,14,'#8ff');
+txt('♥'.repeat(Math.max(0,lives)),W-10,24,20,'#ff4466','right');
+if(combo>=5)txt('COMBO x'+combo,10,44,12,'#f9f','left');
+if(state==='play'){const nxt=boss?0:bossAt-t;if(!boss)txt('BOSS IN '+Math.ceil(nxt)+'s',W-10,44,12,nxt<6?'#f55':'#aaa','right');
+g.fillStyle='#222';g.fillRect(W/2-50,32,100,6);g.fillStyle=shieldCd>0?'#357':'#6cf';g.fillRect(W/2-50,32,100*(1-Math.max(0,shieldCd)/6),6);txt('SHIELD [2]',W/2,52,10,'#6cf')}
+// boss
+if(boss){const by=boss.y+Math.sin(elapsed*5)*4;g.font=(boss.in>0?60+boss.in*30:64)+'px serif';g.textAlign='center';g.textBaseline='middle';
+g.globalAlpha=boss.hit>0&&((elapsed*40|0)%2)?.4:1;g.fillText(boss.e,boss.x,by);g.globalAlpha=1;g.textBaseline='alphabetic';
+g.fillStyle='#000';g.fillRect(W/2-80,66,160,10);g.fillStyle='#f33';g.fillRect(W/2-78,68,156*boss.hp/boss.max,6);
+if(boss.in>0&&((elapsed*8|0)%2))txt('!! BOSS FRUIT !!',W/2,140,26,'#f55')}
+// items
+g.textBaseline='middle';for(const it of items){g.save();g.translate(it.x,it.y);g.rotate(Math.sin(it.rot)*.4);g.font=(it.boss?30:26)+'px serif';g.textAlign='center';g.fillText(it.e,0,0);g.restore()}g.textBaseline='alphabetic';
+// basket
+const y=H-34;g.save();g.translate(bx,y);
+if(shield>0){g.strokeStyle='#6cf';g.lineWidth=3;g.globalAlpha=.5+.3*Math.sin(elapsed*20);g.beginPath();g.arc(0,0,44,Math.PI,0);g.stroke();g.globalAlpha=1}
+g.fillStyle='#a5651f';g.beginPath();g.moveTo(-36,-12);g.lineTo(36,-12);g.lineTo(28,16);g.lineTo(-28,16);g.closePath();g.fill();
+g.fillStyle='#d99342';for(let i=-3;i<=3;i++)g.fillRect(i*9-1,-12,2,28);g.fillRect(-34,-4,68,3);g.fillRect(-31,6,62,3);
+g.fillStyle='#5a3208';g.fillRect(-38,-15,76,5);g.restore();
+for(const p of parts){g.fillStyle=p.c;g.globalAlpha=Math.max(0,p.l*1.6);g.fillRect(p.x,p.y,3,3)}g.globalAlpha=1;
+for(const p of pops)txt(p.s,p.x,p.y,14,p.c);
+if(flash>0){g.fillStyle=`rgba(255,255,255,${flash*.4})`;g.fillRect(0,0,W,H)}
+g.restore();
+if(state==='title'||state==='over'){g.fillStyle='rgba(5,0,20,.75)';g.fillRect(0,0,W,H);
+if(state==='title'){txt('FRUIT CATCHER',W/2,110,40,'#ffe14d');txt('Catch fruit · dodge bombs 💣',W/2,150,15,'#fff');txt('Boss fruit every 30 seconds!',W/2,174,15,'#f9f');
+txt('1 / 3  dash   ·   knob  move   ·   2  shield',W/2,215,13,'#8ff')}
+else{txt('GAME OVER',W/2,120,44,'#ff4466');txt('SCORE '+score+'   BEST '+best,W/2,160,18,'#ffe14d');txt('Survived '+Math.floor(t)+'s · Bosses '+bossN,W/2,185,14,'#fff')}
+if((performance.now()/400|0)%2)txt('PRESS ANY KEY 1 / 2 / 3 TO START',W/2,270,16,'#6f6')}}
+function loop(n){const dt=Math.min(.05,(n-lastT)/1000);lastT=n;update(dt);draw();requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+</script></body></html>

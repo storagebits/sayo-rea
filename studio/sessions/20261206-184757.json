@@ -1,0 +1,977 @@
+{
+ "id": "20261206-184757",
+ "events": [
+  {
+   "type": "question",
+   "q": {
+    "question": "What kind of app should we make for your 3-key pad?",
+    "oled": "Kind of app?",
+    "options": [
+     {
+      "label": "Arcade mini-game",
+      "hint": "Quick reflex game where keys dodge or catch things",
+      "oled": "Reflex arcade game",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ff3366",
+       "#1a1a2e"
+      ]
+     },
+     {
+      "label": "Pocket synth toy",
+      "hint": "Keys trigger sounds, knob sweeps the pitch",
+      "oled": "Pocket synth",
+      "emoji": "\ud83c\udfb9",
+      "colors": [
+       "#00f5d4",
+       "#3a0ca3"
+      ]
+     },
+     {
+      "label": "Focus timer tool",
+      "hint": "Keys start, pause and tag work sessions",
+      "oled": "Focus timer",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#ffb703",
+       "#023047"
+      ]
+     },
+     {
+      "label": "Generative art canvas",
+      "hint": "Knob morphs shapes, keys pick palettes",
+      "oled": "Generative art",
+      "emoji": "\ud83c\udfa8",
+      "colors": [
+       "#ff006e",
+       "#8338ec"
+      ]
+     },
+     {
+      "label": "Dice and card roller",
+      "hint": "Keys roll dice, knob picks how many",
+      "oled": "Dice roller",
+      "emoji": "\ud83c\udfb2",
+      "colors": [
+       "#2a9d8f",
+       "#e9c46a"
+      ]
+     },
+     {
+      "label": "Mood light companion",
+      "hint": "Keys set moods, knob dims or warms the glow",
+      "oled": "Mood light",
+      "emoji": "\ud83d\udca1",
+      "colors": [
+       "#f4a261",
+       "#264653"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "Starting from nothing. We are choosing the kind of small web app that runs on a 3-key macropad (keys 1, 2, 3) plus a knob (left and right turns). No typing is possible, so every choice is made by picking among proposed answers. Once the kind is set, we will decide the core idea, the look, and one twist.",
+    "name": "pad-app-studio",
+    "_secs": 5.2
+   },
+   "history_len": 0,
+   "t": 1796600877.55
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600878.48
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600878.7
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600878.91
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600879.5
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600879.59
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600879.73
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600879.82
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What kind of app should we make for your 3-key pad?",
+    "oled": "Kind of app?",
+    "options": [
+     {
+      "label": "Arcade mini-game",
+      "hint": "Quick reflex game where keys dodge or catch things",
+      "oled": "Reflex arcade game",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ff3366",
+       "#1a1a2e"
+      ]
+     },
+     {
+      "label": "Pocket synth toy",
+      "hint": "Keys trigger sounds, knob sweeps the pitch",
+      "oled": "Pocket synth",
+      "emoji": "\ud83c\udfb9",
+      "colors": [
+       "#00f5d4",
+       "#3a0ca3"
+      ]
+     },
+     {
+      "label": "Focus timer tool",
+      "hint": "Keys start, pause and tag work sessions",
+      "oled": "Focus timer",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#ffb703",
+       "#023047"
+      ]
+     },
+     {
+      "label": "Generative art canvas",
+      "hint": "Knob morphs shapes, keys pick palettes",
+      "oled": "Generative art",
+      "emoji": "\ud83c\udfa8",
+      "colors": [
+       "#ff006e",
+       "#8338ec"
+      ]
+     },
+     {
+      "label": "Dice and card roller",
+      "hint": "Keys roll dice, knob picks how many",
+      "oled": "Dice roller",
+      "emoji": "\ud83c\udfb2",
+      "colors": [
+       "#2a9d8f",
+       "#e9c46a"
+      ]
+     },
+     {
+      "label": "Mood light companion",
+      "hint": "Keys set moods, knob dims or warms the glow",
+      "oled": "Mood light",
+      "emoji": "\ud83d\udca1",
+      "colors": [
+       "#f4a261",
+       "#264653"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "Starting from nothing. We are choosing the kind of small web app that runs on a 3-key macropad (keys 1, 2, 3) plus a knob (left and right turns). No typing is possible, so every choice is made by picking among proposed answers. Once the kind is set, we will decide the core idea, the look, and one twist.",
+    "name": "pad-app-studio",
+    "_secs": 5.2
+   },
+   "history_len": 0,
+   "t": 1796600907.54
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Arcade mini-game",
+   "how": "key",
+   "t": 1796600916.52
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What's the core idea of your arcade mini-game?",
+    "oled": "Pick the core loop",
+    "options": [
+     {
+      "label": "Catch falling fruit",
+      "hint": "Knob slides a basket; keys grab bonus items.",
+      "oled": "Catch the fruit!",
+      "emoji": "\ud83c\udf4e",
+      "colors": [
+       "#ff6b6b",
+       "#ffd93d"
+      ]
+     },
+     {
+      "label": "Dodge the meteors",
+      "hint": "Knob steers your ship; keys fire or boost.",
+      "oled": "Dodge meteors",
+      "emoji": "\u2604\ufe0f",
+      "colors": [
+       "#0b1d3a",
+       "#4cc9f0"
+      ]
+     },
+     {
+      "label": "Whack the moles",
+      "hint": "Each key hits a hole; knob sets the pace.",
+      "oled": "Whack-a-mole",
+      "emoji": "\ud83d\udd28",
+      "colors": [
+       "#7a4e2d",
+       "#a7c957"
+      ]
+     },
+     {
+      "label": "Stack the tower",
+      "hint": "Keys drop blocks; knob nudges the swinging one.",
+      "oled": "Stack it high",
+      "emoji": "\ud83e\uddf1",
+      "colors": [
+       "#f4a261",
+       "#2a9d8f"
+      ]
+     },
+     {
+      "label": "Rhythm beat tapper",
+      "hint": "Keys hit notes on three lanes, knob sets tempo.",
+      "oled": "Tap the beat",
+      "emoji": "\ud83e\udd41",
+      "colors": [
+       "#7b2cbf",
+       "#f72585"
+      ]
+     },
+     {
+      "label": "Frogger river crossing",
+      "hint": "Knob moves the frog; keys leap or wait.",
+      "oled": "Cross the river",
+      "emoji": "\ud83d\udc38",
+      "colors": [
+       "#2d6a4f",
+       "#95d5b2"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "An arcade mini-game playable with a 3-key macropad and a knob, with no typing. Keys 1/2/3 (F13/F16/F17) trigger actions and the knob (F18 left, F19 right, or ArrowLeft/ArrowRight) moves or adjusts. The core loop, look, and twist are still to be chosen.",
+    "name": "pad-arcade-mini",
+    "_secs": 6.2
+   },
+   "history_len": 1,
+   "t": 1796600916.79
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Catch falling fruit",
+   "how": "key",
+   "t": 1796600927.11
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which look should your fruit-catching game have?",
+    "oled": "Which look for it?",
+    "options": [
+     {
+      "label": "Retro arcade cabinet",
+      "hint": "Chunky pixels, neon scanlines, and a chiptune beat.",
+      "oled": "PIXEL ARCADE",
+      "emoji": "\ud83d\udc7e",
+      "colors": [
+       "#ff2e88",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Cozy orchard morning",
+      "hint": "Soft pastel sky, hand-drawn fruit, and birdsong sounds.",
+      "oled": "SOFT ORCHARD",
+      "emoji": "\ud83c\udf51",
+      "colors": [
+       "#ffd6a5",
+       "#a8e6cf"
+      ]
+     },
+     {
+      "label": "Juicy cartoon splash",
+      "hint": "Bold outlines, bouncy squash-and-stretch, and paint splats on catch.",
+      "oled": "JUICY SPLASH",
+      "emoji": "\ud83c\udf49",
+      "colors": [
+       "#ff5964",
+       "#ffe66d"
+      ]
+     },
+     {
+      "label": "Night market lanterns",
+      "hint": "Dark stalls, glowing paper lanterns, and fruit that twinkles.",
+      "oled": "NIGHT LANTERNS",
+      "emoji": "\ud83c\udfee",
+      "colors": [
+       "#1b1f3b",
+       "#f4a261"
+      ]
+     },
+     {
+      "label": "Stained-glass fruit",
+      "hint": "Fruit shaped like colored glass, with light beams behind the catch.",
+      "oled": "GLASS MOSAIC",
+      "emoji": "\ud83d\udd2e",
+      "colors": [
+       "#7b2cbf",
+       "#3a86ff"
+      ]
+     },
+     {
+      "label": "Tiny paper origami",
+      "hint": "Folded paper fruit that unfolds into a star when caught.",
+      "oled": "ORIGAMI FOLD",
+      "emoji": "\ud83e\udda2",
+      "colors": [
+       "#f1faee",
+       "#e63946"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "A small web arcade game where fruit falls from the top and the player moves a basket left or right to catch it. The three macropad keys and the knob are the only controls, with 1/2/3 and arrow keys as fallbacks. The visual style is still being chosen.",
+    "name": "fruit-catch",
+    "_secs": 6.7
+   },
+   "history_len": 2,
+   "t": 1796600927.38
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Retro arcade cabinet",
+   "how": "key",
+   "t": 1796600931.17
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which twist should make your fruit catcher special?",
+    "oled": "Which twist?",
+    "options": [
+     {
+      "label": "Rotten bombs to dodge",
+      "hint": "Some falling fruit turns rotten, so catching it costs a life.",
+      "oled": "Dodge rotten fruit",
+      "emoji": "\ud83d\udca3",
+      "colors": [
+       "#2b1d0e",
+       "#ff4d4d"
+      ]
+     },
+     {
+      "label": "Combo multiplier streaks",
+      "hint": "Catch fruit in a row to multiply points, and a miss resets it.",
+      "oled": "Chain x2, x4, x8",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#1a0030",
+       "#ff9d00"
+      ]
+     },
+     {
+      "label": "Knob-tilted basket",
+      "hint": "The knob slides the basket, and fruit drifts with wind gusts.",
+      "oled": "Wind shifts fruit",
+      "emoji": "\ud83c\udf2c\ufe0f",
+      "colors": [
+       "#0b2a3c",
+       "#7fdbff"
+      ]
+     },
+     {
+      "label": "Boss fruit every 30s",
+      "hint": "A giant golden fruit appears and must be caught several times.",
+      "oled": "Giant gold boss",
+      "emoji": "\ud83d\udc51",
+      "colors": [
+       "#3a2a00",
+       "#ffd700"
+      ]
+     },
+     {
+      "label": "Arcade high-score initials",
+      "hint": "Score saves to a cabinet leaderboard, picked with the knob.",
+      "oled": "Pick your initials",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#000000",
+       "#39ff14"
+      ]
+     },
+     {
+      "label": "Two-player split screen",
+      "hint": "Two baskets share the pad: key 1 and 2 for one, 3 and knob for the other.",
+      "oled": "Two baskets, one pad",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#2a0a2a",
+       "#ff66cc"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "A retro arcade cabinet-style mini-game where fruit falls from the top of the screen and the player catches it with a basket. The 3-key pad and knob (or 1/2/3 and arrow keys) control the basket and the game menus. The twist is still to be chosen.",
+    "name": "fruit-catch-cabinet",
+    "_secs": 6.2
+   },
+   "history_len": 3,
+   "t": 1796600933.61
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600937.89
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600938.73
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600939.1
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600939.97
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600940.26
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600940.39
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600941.02
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600941.12
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600941.26
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600941.44
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600941.96
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796600942.67
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600943.45
+  },
+  {
+   "type": "pick",
+   "index": 3,
+   "page": 1,
+   "key": 1,
+   "label": "Boss fruit every 30s",
+   "how": "key",
+   "t": 1796600944.66
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Your fruit catcher has its plan. Build it now?",
+    "oled": "Build it now?",
+    "options": [
+     {
+      "label": "Build it now",
+      "hint": "Generate the retro fruit-catching game with the boss every 30s",
+      "oled": "Build it now",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ff2e88",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "One more detail",
+      "hint": "Add one refinement before building, such as sound or scoring",
+      "oled": "One more detail",
+      "emoji": "\ud83d\udd0d",
+      "colors": [
+       "#ffd400",
+       "#1a1a2e"
+      ]
+     },
+     {
+      "label": "Start over",
+      "hint": "Discard these choices and restart the discovery questions",
+      "oled": "Start over",
+      "emoji": "\ud83d\udd04",
+      "colors": [
+       "#39ff14",
+       "#0b0b1e"
+      ]
+     },
+     {
+      "label": "Neon CRT scanlines",
+      "hint": "Add glowing scanlines and a curved screen bezel overlay",
+      "oled": "Neon CRT glow",
+      "emoji": "\ud83d\udcfa",
+      "colors": [
+       "#00ffd5",
+       "#120024"
+      ]
+     },
+     {
+      "label": "Chiptune arcade sounds",
+      "hint": "Bleepy 8-bit sound effects for catches, misses, and boss hits",
+      "oled": "8-bit bleeps",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#ff6ec7",
+       "#2b0a3d"
+      ]
+     },
+     {
+      "label": "Combo sparkle streaks",
+      "hint": "Consecutive catches build a multiplier with fruit-colored sparks",
+      "oled": "Combo x2 sparkle",
+      "emoji": "\u2728",
+      "colors": [
+       "#ff9f1c",
+       "#3a0ca3"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A retro arcade cabinet style mini-game where fruit falls from the top and the player moves a basket left and right to catch it. Every 30 seconds a boss fruit appears with its own behavior and points. Controls are the 3-key pad, knob left and right, or keys 1/2/3 and arrow keys; the knob press (F20) is never used.",
+    "name": "fruit-catch-boss",
+    "_secs": 6.7
+   },
+   "history_len": 4,
+   "t": 1796600944.93
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796600945.63
+  },
+  {
+   "type": "pick",
+   "index": 4,
+   "page": 1,
+   "key": 2,
+   "label": "Chiptune arcade sounds",
+   "how": "key",
+   "t": 1796600946.71
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Your retro fruit catcher is planned. Build it now?",
+    "oled": "Build it now?",
+    "options": [
+     {
+      "label": "Build it now",
+      "hint": "Builds the full game with chiptune sounds and boss fruit",
+      "oled": "> BUILD START",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ff2e88",
+       "#1b0a3c"
+      ]
+     },
+     {
+      "label": "One more detail",
+      "hint": "Lets you add one refinement before building",
+      "oled": "> ONE MORE?",
+      "emoji": "\ud83d\udd0d",
+      "colors": [
+       "#00e5ff",
+       "#0b1d2e"
+      ]
+     },
+     {
+      "label": "Start over",
+      "hint": "Discards this plan and restarts the discovery questions",
+      "oled": "> RESET GAME",
+      "emoji": "\ud83d\udd04",
+      "colors": [
+       "#ffb000",
+       "#2a1a00"
+      ]
+     },
+     {
+      "label": "Add a high-score table",
+      "hint": "Saves top 5 scores with arcade-style three-letter initials",
+      "oled": "> HI-SCORE 5",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#ffd700",
+       "#3a2a00"
+      ]
+     },
+     {
+      "label": "Lanes on keys 1-3",
+      "hint": "Keys 1, 2, 3 catch fruit in left, middle, right lanes",
+      "oled": "> 3 LANES",
+      "emoji": "\ud83c\udf52",
+      "colors": [
+       "#39ff14",
+       "#0a2a0a"
+      ]
+     },
+     {
+      "label": "Scanline CRT glow",
+      "hint": "Adds scanlines, screen curvature and phosphor glow",
+      "oled": "> CRT MODE",
+      "emoji": "\ud83d\udcfa",
+      "colors": [
+       "#7cfc00",
+       "#001a1a"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A retro arcade cabinet-style fruit catching game where fruit falls and the player moves a basket to catch it. Every 30 seconds a boss fruit appears with a bigger challenge. Chiptune arcade sounds accompany play. Controls: keys 1/2/3 (F13/F16/F17) or 1/2/3 keys, knob turns F18/F19 or ArrowLeft/ArrowRight move the basket; knob press F20 is never used.",
+    "name": "fruit-catch-boss",
+    "_secs": 7.6
+   },
+   "history_len": 5,
+   "t": 1796600953.2
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Build it now",
+   "how": "key",
+   "t": 1796600963.34
+  },
+  {
+   "type": "build",
+   "change": null,
+   "spec": "A retro arcade cabinet-style fruit catching game where fruit falls and the player moves a basket to catch it. Every 30 seconds a boss fruit appears with a bigger challenge. Chiptune arcade sounds accompany play. Controls: keys 1/2/3 (F13/F16/F17) or 1/2/3 keys, knob turns F18/F19 or ArrowLeft/ArrowRight move the basket; knob press F20 is never used.",
+   "t": 1796600963.6
+  },
+  {
+   "type": "built",
+   "v": 1,
+   "said": "I built `index.html`, a retro arcade-cabinet fruit catcher with chiptune sounds and a boss fruit every 30 seconds. I haven't opened it in a browser or tested it.\n\nKeys 1 and 3 dash the basket left and right, key 2 raises a shield, and the knob or the arrow keys move the basket. F20 is ignored, and a",
+   "cost": 0.1448975,
+   "secs": 47,
+   "model": "sonnet",
+   "t": 1796601010.54
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should we change next?",
+    "oled": "What to change?",
+    "options": [
+     {
+      "label": "Ramping fall speed",
+      "hint": "Fruit drops faster as your score climbs higher.",
+      "oled": "Faster drops",
+      "emoji": "\u26a1",
+      "colors": [
+       "#ff3366",
+       "#ffcc00"
+      ]
+     },
+     {
+      "label": "Catch combo multiplier",
+      "hint": "Consecutive catches stack points, with a flashing x-counter.",
+      "oled": "Combo x2, x3",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff6600",
+       "#ffee00"
+      ]
+     },
+     {
+      "label": "Boss rage mode",
+      "hint": "Each boss fight gets angrier, faster, and throws more fruit.",
+      "oled": "Angry boss",
+      "emoji": "\ud83d\ude24",
+      "colors": [
+       "#ff0055",
+       "#220022"
+      ]
+     },
+     {
+      "label": "Three lives with hearts",
+      "hint": "Missing a fruit costs a heart; the game ends at zero.",
+      "oled": "Three lives",
+      "emoji": "\u2764\ufe0f",
+      "colors": [
+       "#ff2244",
+       "#00ffcc"
+      ]
+     },
+     {
+      "label": "Phosphor CRT screen look",
+      "hint": "Adds scanlines, green glow, and a subtle screen flicker.",
+      "oled": "CRT scanlines",
+      "emoji": "\ud83d\udcfa",
+      "colors": [
+       "#33ff66",
+       "#003300"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Leave this fruit catcher as is and plan something new.",
+      "oled": "New app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#3366ff",
+       "#ffffff"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "Version 1 is a retro arcade cabinet fruit catcher controlled by three keys and a knob: keys 1, 2, 3 and the knob's left and right turns move and act. Fruit falls from the top, a boss fruit appears every 30 seconds, and chiptune sound plays. The next iteration will be built as soon as you pick one change.",
+    "name": "fruit-catcher-retro",
+    "_secs": 8.4
+   },
+   "history_len": 6,
+   "t": 1796601018.91
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Ramping fall speed",
+   "how": "key",
+   "t": 1796601022.57
+  },
+  {
+   "type": "build",
+   "change": "Ramping fall speed: Fruit drops faster as your score climbs higher.",
+   "spec": "Version 1 is a retro arcade cabinet fruit catcher controlled by three keys and a knob: keys 1, 2, 3 and the knob's left and right turns move and act. Fruit falls from the top, a boss fruit appears every 30 seconds, and chiptune sound plays. The next iteration will be built as soon as you pick one change.",
+   "t": 1796601022.84
+  },
+  {
+   "type": "built",
+   "v": 2,
+   "said": "Fruit now falls faster as your score climbs, up to 2.5\u00d7 normal speed at 750 points, and a \"SPEED x\" readout appears under the score. I haven't run it in a browser.",
+   "cost": 0.18006710000000004,
+   "secs": 7,
+   "model": "sonnet",
+   "t": 1796601029.77
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should we change next in your fruit catcher?",
+    "oled": "Change what next?",
+    "options": [
+     {
+      "label": "Combo multiplier",
+      "hint": "Catch fruit in a row to multiply your points, up to x4.",
+      "oled": "Combo x2 to x4",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff4d00",
+       "#ffd400"
+      ]
+     },
+     {
+      "label": "Golden pineapple power-up",
+      "hint": "A rare golden pineapple slows time for five seconds.",
+      "oled": "Golden pineapple",
+      "emoji": "\ud83c\udf4d",
+      "colors": [
+       "#ffd400",
+       "#ff9f1c"
+      ]
+     },
+     {
+      "label": "Three hearts",
+      "hint": "Three lives; each missed fruit costs one heart.",
+      "oled": "Three hearts",
+      "emoji": "\u2764\ufe0f",
+      "colors": [
+       "#ff2e63",
+       "#252a34"
+      ]
+     },
+     {
+      "label": "Wind gusts",
+      "hint": "Sideways gusts push falling fruit off its straight path.",
+      "oled": "Wind gusts",
+      "emoji": "\ud83d\udca8",
+      "colors": [
+       "#7bd3ea",
+       "#1b262c"
+      ]
+     },
+     {
+      "label": "Neon CRT glow",
+      "hint": "Brighter neon palette with scanlines and a screen shake on bosses.",
+      "oled": "Neon CRT glow",
+      "emoji": "\ud83d\udcfa",
+      "colors": [
+       "#00ffcc",
+       "#ff00e6"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this fruit catcher and begin a fresh idea.",
+      "oled": "Start new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#3a0ca3",
+       "#4cc9f0"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A retro arcade cabinet fruit-catching game played with a 3-key macropad and knob: keys 1/2/3 and knob left/right move the basket, with chiptune sounds. Fall speed ramps up over time, and every 30 seconds a boss fruit appears. Version 2 is built and the user has seen it; the next change will be built right away.",
+    "name": "fruit-catcher-arcade",
+    "_secs": 7.8
+   },
+   "history_len": 7,
+   "t": 1796601037.61
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Combo multiplier",
+   "how": "key",
+   "t": 1796601074.18
+  },
+  {
+   "type": "build",
+   "change": "Combo multiplier: Catch fruit in a row to multiply your points, up to x4.",
+   "spec": "A retro arcade cabinet fruit-catching game played with a 3-key macropad and knob: keys 1/2/3 and knob left/right move the basket, with chiptune sounds. Fall speed ramps up over time, and every 30 seconds a boss fruit appears. Version 2 is built and the user has seen it; the next change will be built right away.",
+   "t": 1796601074.44
+  },
+  {
+   "type": "built",
+   "v": 3,
+   "said": "Catching fruit in a row now multiplies your points: x2 at 5 in a row, x3 at 10 and x4 at 15 (capped at x4). The multiplier shows in the combo readout and in the point pop-ups, and a miss resets it. I haven't run it in a browser.",
+   "cost": 0.21521610000000005,
+   "secs": 6,
+   "model": "sonnet",
+   "t": 1796601080.08
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Version 3 is live: what should we change next in your fruit catcher?",
+    "oled": "What change next?",
+    "options": [
+     {
+      "label": "Shield power-up bubble",
+      "hint": "A rare blue bubble falls; catching it blocks one missed fruit.",
+      "oled": "Shield power-up",
+      "emoji": "\ud83e\udee7",
+      "colors": [
+       "#00e5ff",
+       "#0a0f2c"
+      ]
+     },
+     {
+      "label": "Neon night-sky palette",
+      "hint": "Swap the look to deep purple sky with glowing neon fruit.",
+      "oled": "Neon night sky",
+      "emoji": "\ud83c\udf03",
+      "colors": [
+       "#ff2bd6",
+       "#1a0836"
+      ]
+     },
+     {
+      "label": "Coin-jingle combo sound",
+      "hint": "Each catch in a combo plays a rising chiptune arpeggio.",
+      "oled": "Rising combo jingle",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#ffd21f",
+       "#2b1d00"
+      ]
+     },
+     {
+      "label": "Storm level every minute",
+      "hint": "Fruit falls in sideways gusts and bursts of faster rain.",
+      "oled": "Storm bursts",
+      "emoji": "\u26c8\ufe0f",
+      "colors": [
+       "#5ec8ff",
+       "#1b2a3a"
+      ]
+     },
+     {
+      "label": "Two lives, harder fall",
+      "hint": "Only two misses allowed, but fruit drops quicker throughout.",
+      "oled": "Hard: 2 lives",
+      "emoji": "\ud83d\udc80",
+      "colors": [
+       "#ff3b3b",
+       "#200606"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this fruit catcher and plan a fresh app from scratch.",
+      "oled": "Start a new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#7cff6b",
+       "#0b1f08"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A retro arcade fruit-catching game controlled by three keys and a knob: catch falling fruit, with a boss fruit every 30 seconds, chiptune sounds, a ramping fall speed, and a combo multiplier. Version 3 is built and seen by the user. The next change will be built immediately once picked.",
+    "name": "fruit-catcher-arcade",
+    "_secs": 8.1
+   },
+   "history_len": 8,
+   "t": 1796601088.17
+  }
+ ]
+}
