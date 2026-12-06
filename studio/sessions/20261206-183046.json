@@ -1,0 +1,619 @@
+{
+ "id": "20261206-183046",
+ "events": [
+  {
+   "type": "question",
+   "q": {
+    "question": "What kind of app should we make with your 3 keys and knob?",
+    "oled": "What kind of app?",
+    "options": [
+     {
+      "label": "Pocket arcade game",
+      "hint": "Quick reflex game where keys and knob steer the action.",
+      "oled": "Arcade: reflex",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ff3b6b",
+       "#1a0b2e"
+      ]
+     },
+     {
+      "label": "Generative art toy",
+      "hint": "Turn the knob to morph patterns, keys to pick palettes.",
+      "oled": "Art: morph shapes",
+      "emoji": "\ud83c\udfa8",
+      "colors": [
+       "#ffb347",
+       "#2b1d4f"
+      ]
+     },
+     {
+      "label": "Focus timer companion",
+      "hint": "Keys start, pause, and tag sessions; the knob sets minutes.",
+      "oled": "Timer: focus pad",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#4fd1c5",
+       "#123040"
+      ]
+     },
+     {
+      "label": "Pocket drum machine",
+      "hint": "Each key plays a sound; the knob shifts tempo and pitch.",
+      "oled": "Music: drum beats",
+      "emoji": "\ud83e\udd41",
+      "colors": [
+       "#f6e05e",
+       "#3c1f1f"
+      ]
+     },
+     {
+      "label": "Tiny virtual pet",
+      "hint": "Keys feed, play, and rest the pet; the knob browses its mood.",
+      "oled": "Pet: feed play rest",
+      "emoji": "\ud83d\udc23",
+      "colors": [
+       "#9ae6b4",
+       "#22355a"
+      ]
+     },
+     {
+      "label": "Mood dice roller",
+      "hint": "Keys roll different dice; the knob picks the dice sides.",
+      "oled": "Dice: roll decide",
+      "emoji": "\ud83c\udfb2",
+      "colors": [
+       "#d6bcfa",
+       "#2d3748"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "Nothing built yet. We are in discovery to decide the kind of web app to build for a 3-key macropad with a knob, where the user only picks from proposed answers and never types. Next we will settle the core idea, the look, and one twist before building.",
+    "name": "pad-discovery",
+    "_secs": 6.5
+   },
+   "history_len": 0,
+   "t": 1796599846.0
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Pocket arcade game",
+   "how": "key",
+   "t": 1796599857.12
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What is the core idea of your pocket arcade game?",
+    "oled": "Core idea?",
+    "options": [
+     {
+      "label": "Catch falling stars",
+      "hint": "Slide left or right to catch drops; misses cost a life.",
+      "oled": "Catch stars",
+      "emoji": "\u2b50",
+      "colors": [
+       "#ffd23f",
+       "#1b1b3a"
+      ]
+     },
+     {
+      "label": "Dodge the asteroid rain",
+      "hint": "Weave through meteors; the pace ramps up every minute.",
+      "oled": "Dodge rocks",
+      "emoji": "\u2604\ufe0f",
+      "colors": [
+       "#ff6b35",
+       "#2b0a3d"
+      ]
+     },
+     {
+      "label": "Stack swinging blocks",
+      "hint": "Drop each block on the last so the tower stays steady.",
+      "oled": "Stack blocks",
+      "emoji": "\ud83e\uddf1",
+      "colors": [
+       "#4ecdc4",
+       "#1a1a2e"
+      ]
+     },
+     {
+      "label": "Pong-style paddle rally",
+      "hint": "Bounce a ball back with your paddle; the rally speeds up.",
+      "oled": "Paddle rally",
+      "emoji": "\ud83c\udfd3",
+      "colors": [
+       "#00ff9c",
+       "#0b132b"
+      ]
+     },
+     {
+      "label": "Sneak through a maze",
+      "hint": "Find the exit while dodging patrolling guards in the dark.",
+      "oled": "Maze sneak",
+      "emoji": "\ud83e\udded",
+      "colors": [
+       "#9b5de5",
+       "#101820"
+      ]
+     },
+     {
+      "label": "Frog hop across the river",
+      "hint": "Hop logs and lily pads; one key jumps, the knob aims.",
+      "oled": "Frog hop",
+      "emoji": "\ud83d\udc38",
+      "colors": [
+       "#7bd389",
+       "#0d3b26"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "A pocket arcade game played with a 3-key macropad and a knob, where the player only chooses from proposed options and never types. The kind of app is settled as a pocket arcade game; the core mechanic, look, and twist are still to be decided, one question at a time.",
+    "name": "pocket-arcade",
+    "_secs": 7.2
+   },
+   "history_len": 1,
+   "t": 1796599857.39
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796599862.3
+  },
+  {
+   "type": "pick",
+   "index": 5,
+   "page": 1,
+   "key": 3,
+   "label": "Frog hop across the river",
+   "how": "key",
+   "t": 1796599871.42
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which look should the frog river have?",
+    "oled": "Pick the look?",
+    "options": [
+     {
+      "label": "8-bit retro pond",
+      "hint": "Chunky pixel sprites, chiptune-style palette, classic arcade feel.",
+      "oled": "8-bit pond",
+      "emoji": "\ud83d\udc38",
+      "colors": [
+       "#2e7d32",
+       "#29b6f6"
+      ]
+     },
+     {
+      "label": "Neon night river",
+      "hint": "Glowing lanes and logs on a dark background, synthwave vibes.",
+      "oled": "Neon night",
+      "emoji": "\ud83c\udf03",
+      "colors": [
+       "#0a0a1a",
+       "#ff2bd6"
+      ]
+     },
+     {
+      "label": "Paper watercolor pond",
+      "hint": "Soft hand-painted lily pads and gentle ripple animations.",
+      "oled": "Paper pond",
+      "emoji": "\ud83e\udeb7",
+      "colors": [
+       "#a5d6a7",
+       "#81d4fa"
+      ]
+     },
+     {
+      "label": "Psychedelic lava lamp",
+      "hint": "Warped wavy water and shifting colors that pulse with each hop.",
+      "oled": "Psychedelic",
+      "emoji": "\ud83c\udf00",
+      "colors": [
+       "#ff6ec7",
+       "#7b2ff7"
+      ]
+     },
+     {
+      "label": "Icy winter floes",
+      "hint": "Frosty ice floes, cold blues, and a snowy drifting background.",
+      "oled": "Icy floes",
+      "emoji": "\u2744\ufe0f",
+      "colors": [
+       "#e3f2fd",
+       "#90caf9"
+      ]
+     },
+     {
+      "label": "Sunset silhouette dusk",
+      "hint": "Orange sky, dark frog silhouettes, and reflective water at dusk.",
+      "oled": "Sunset dusk",
+      "emoji": "\ud83c\udf05",
+      "colors": [
+       "#ff7043",
+       "#3e2723"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "A pocket arcade game where a frog hops across a river. The knob or keys move the frog across moving logs and lily pads, and the goal is to reach the far bank without falling in. Controls: keys 1/2/3 and knob left/right (F13/F16/F17/F18/F19, or 1/2/3 and ArrowLeft/ArrowRight); F20 is reserved and never used. The visual style is still being chosen.",
+    "name": "frog-hop-river",
+    "_secs": 7.6
+   },
+   "history_len": 2,
+   "t": 1796599879.26
+  },
+  {
+   "type": "pick",
+   "index": 1,
+   "page": 0,
+   "key": 2,
+   "label": "Neon night river",
+   "how": "key",
+   "t": 1796599895.58
+  },
+  {
+   "type": "question",
+   "q": {
+    "name": "neon-frog-hop",
+    "question": "What's the twist?",
+    "oled": "What's the twist?",
+    "options": [
+     {
+      "label": "Rhythm hops that sync to the beat",
+      "hint": "Each hop must land on a pulsing neon beat for bonus points.",
+      "oled": "Hop on the beat",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#ff2e88",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Only glowing logs keep you afloat",
+      "hint": "Dim logs sink under the frog, so you must chase the glow.",
+      "oled": "Glow logs only",
+      "emoji": "\ud83e\udeb5",
+      "colors": [
+       "#39ff14",
+       "#0b0b2b"
+      ]
+     },
+     {
+      "label": "River tide flips direction each round",
+      "hint": "The current reverses every round, so your hops must adapt.",
+      "oled": "Tide flips sides",
+      "emoji": "\ud83c\udf0a",
+      "colors": [
+       "#00ffd5",
+       "#1a0033"
+      ]
+     },
+     {
+      "label": "Catch fireflies for extra lives",
+      "hint": "Fireflies drift over the water; grabbing them adds a life.",
+      "oled": "Firefly lives",
+      "emoji": "\u2728",
+      "colors": [
+       "#ffe600",
+       "#0d1b3d"
+      ]
+     },
+     {
+      "label": "Lightning flashes stun the frog",
+      "hint": "Storm flashes freeze the frog mid-hop for a brief moment.",
+      "oled": "Lightning stuns",
+      "emoji": "\u26a1",
+      "colors": [
+       "#f5f5ff",
+       "#2a0a4a"
+      ]
+     },
+     {
+      "label": "Lily pads vanish after landing",
+      "hint": "Each pad disappears after one landing, so keep moving forward.",
+      "oled": "Vanishing lilies",
+      "emoji": "\ud83e\udeb7",
+      "colors": [
+       "#ff6ec7",
+       "#101820"
+      ]
+     }
+    ],
+    "ready": false,
+    "spec": "A pocket arcade game where a frog hops across a neon-night river using three keys (hop left, hop forward, hop right) and a knob to steer or pick. The look is a glowing neon river at night with bright logs and lily pads. One twist is still to be chosen to make it stand out.",
+    "_secs": 9.2
+   },
+   "history_len": 3,
+   "t": 1796599895.84
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Rhythm hops that sync to the beat",
+   "how": "key",
+   "t": 1796599905.97
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Ready to build the neon beat-hopping frog game?",
+    "oled": "Build it now?",
+    "options": [
+     {
+      "label": "Build it now",
+      "hint": "Generate the neon frog river game with beat-synced hops.",
+      "oled": "BUILD IT NOW",
+      "emoji": "\ud83d\ude80",
+      "colors": [
+       "#0a0a2a",
+       "#ff2fd6"
+      ]
+     },
+     {
+      "label": "One more detail",
+      "hint": "Refine one more gameplay or visual detail before building.",
+      "oled": "ONE MORE DETAIL",
+      "emoji": "\ud83d\udd0d",
+      "colors": [
+       "#101030",
+       "#00e5ff"
+      ]
+     },
+     {
+      "label": "Start over",
+      "hint": "Discard this idea and begin discovery again.",
+      "oled": "START OVER",
+      "emoji": "\ud83d\udd04",
+      "colors": [
+       "#1a0f2e",
+       "#ffb000"
+      ]
+     },
+     {
+      "label": "Three log lanes",
+      "hint": "Each key hops the frog onto one of three moving logs.",
+      "oled": "3 LANES, 3 KEYS",
+      "emoji": "\ud83e\udeb5",
+      "colors": [
+       "#061a2b",
+       "#39ff14"
+      ]
+     },
+     {
+      "label": "Combo multiplier",
+      "hint": "Chain on-beat hops to build a score multiplier.",
+      "oled": "COMBO MULTIPLIER",
+      "emoji": "\u2b50",
+      "colors": [
+       "#120a24",
+       "#ff5ca8"
+      ]
+     },
+     {
+      "label": "Knob sets tempo",
+      "hint": "The knob changes the river's BPM, speeding up each level.",
+      "oled": "KNOB SETS BPM",
+      "emoji": "\ud83d\udc0a",
+      "colors": [
+       "#03233a",
+       "#7cfc00"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A pocket arcade game where a frog hops across a neon-night river. Each hop must land on the beat: the river pulses at a tempo, and timing your key press on the rhythm moves the frog across logs and lily pads. The three keys (or 1/2/3 and arrows) choose the hop direction, and the knob (F18/F19 or ArrowLeft/ArrowRight) steers or adjusts pace. The knob press F20 is reserved and never used.",
+    "name": "neon-beat-frog",
+    "_secs": 8.0
+   },
+   "history_len": 4,
+   "t": 1796599906.24
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Build it now",
+   "how": "key",
+   "t": 1796599910.96
+  },
+  {
+   "type": "build",
+   "change": null,
+   "spec": "A pocket arcade game where a frog hops across a neon-night river. Each hop must land on the beat: the river pulses at a tempo, and timing your key press on the rhythm moves the frog across logs and lily pads. The three keys (or 1/2/3 and arrows) choose the hop direction, and the knob (F18/F19 or ArrowLeft/ArrowRight) steers or adjusts pace. The knob press F20 is reserved and never used.",
+   "t": 1796599911.22
+  },
+  {
+   "type": "built",
+   "v": 1,
+   "said": "I built `index.html`, a neon-night frog game where you hop on the beat with keys 1/2/3 (left, ahead, right) and turn the knob (F18/F19 or the arrow keys) to change the tempo. I haven't run it in a browser, so it is untested. The page has an on-screen key legend, and F20 is ignored.",
+   "cost": 0.2258805,
+   "secs": 90,
+   "model": "sonnet",
+   "t": 1796600000.92
+  },
+  {
+   "type": "question",
+   "q": {
+    "name": "neon-beat-frog",
+    "question": "Which change should the neon beat frog get next?",
+    "oled": "Change what next?",
+    "options": [
+     {
+      "label": "Tempo ramps up",
+      "hint": "Beat speeds up every ten clean hops, then settles.",
+      "oled": "Tempo ramps up",
+      "emoji": "\ud83e\udd41",
+      "colors": [
+       "#ff2e88",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Combo multiplier",
+      "hint": "Consecutive on-beat hops stack a score multiplier.",
+      "oled": "Combo x2 x3 x4",
+      "emoji": "\u26a1",
+      "colors": [
+       "#ffe600",
+       "#ff00aa"
+      ]
+     },
+     {
+      "label": "Logs pulse to beat",
+      "hint": "Floating logs bob and glow in time with the music.",
+      "oled": "Logs pulse",
+      "emoji": "\ud83e\udeb5",
+      "colors": [
+       "#7b2cff",
+       "#00ffcc"
+      ]
+     },
+     {
+      "label": "Chiptune hop sounds",
+      "hint": "Each hop plays a bright chiptune note on the beat.",
+      "oled": "Chiptune hops",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#00ff9c",
+       "#ff6ec7"
+      ]
+     },
+     {
+      "label": "Harder river lanes",
+      "hint": "Fewer safe logs and a shorter beat window to hit.",
+      "oled": "Harder lanes",
+      "emoji": "\ud83c\udf0a",
+      "colors": [
+       "#0a0a2a",
+       "#ff3d00"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this frog game and build something different.",
+      "oled": "Start new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#1a1a2e",
+       "#e94560"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon night river where a frog hops across floating logs, and every hop must land in time with the beat. Version 1 is playable with the three keys (F13/F16/F17 or 1/2/3 to hop left, forward, right, or equivalent) and the knob (F18/F19 or arrow keys) to steer. The next change is chosen from the options and will be built immediately.",
+    "_secs": 8.2
+   },
+   "history_len": 5,
+   "t": 1796600009.45
+  },
+  {
+   "type": "pick",
+   "index": 1,
+   "page": 0,
+   "key": 2,
+   "label": "Combo multiplier",
+   "how": "key",
+   "t": 1796600039.59
+  },
+  {
+   "type": "build",
+   "change": "Combo multiplier: Consecutive on-beat hops stack a score multiplier.",
+   "spec": "A neon night river where a frog hops across floating logs, and every hop must land in time with the beat. Version 1 is playable with the three keys (F13/F16/F17 or 1/2/3 to hop left, forward, right, or equivalent) and the knob (F18/F19 or arrow keys) to steer. The next change is chosen from the options and will be built immediately.",
+   "t": 1796600039.86
+  },
+  {
+   "type": "built",
+   "v": 2,
+   "said": "Consecutive on-beat hops now stack a score multiplier (+1\u00d7 every 3 hops, up to \u00d78). The HUD shows the current multiplier and hop streak, and each hop pops up its points with the multiplier. A missed beat or a splash resets it. I haven't run the game in a browser, so none of this has been tested.",
+   "cost": 0.2516736,
+   "secs": 13,
+   "model": "sonnet",
+   "t": 1796600052.42
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which change should the neon beat frog get next?",
+    "oled": "Next change?",
+    "options": [
+     {
+      "label": "Tempo ramp-up",
+      "hint": "The beat speeds up every ten successful hops.",
+      "oled": "Tempo ramp up",
+      "emoji": "\u23e9",
+      "colors": [
+       "#ff00ff",
+       "#00ffff"
+      ]
+     },
+     {
+      "label": "Golden lily pads",
+      "hint": "Rare gold pads appear and double your points.",
+      "oled": "Gold lily pads",
+      "emoji": "\ud83c\udf1f",
+      "colors": [
+       "#ffd700",
+       "#ff8c00"
+      ]
+     },
+     {
+      "label": "Thunder off-beat rounds",
+      "hint": "Storm flashes shift the beat so you must trust your ear.",
+      "oled": "Thunder off-beat",
+      "emoji": "\u26c8\ufe0f",
+      "colors": [
+       "#7b2cbf",
+       "#3a0ca3"
+      ]
+     },
+     {
+      "label": "Synth croak sounds",
+      "hint": "Swap the click hops for retro synth croaks.",
+      "oled": "Synth croak sounds",
+      "emoji": "\ud83c\udfb9",
+      "colors": [
+       "#00f5d4",
+       "#f15bb5"
+      ]
+     },
+     {
+      "label": "Dawn palette shift",
+      "hint": "The river slides from neon night into sunrise colours.",
+      "oled": "Dawn palette",
+      "emoji": "\ud83c\udf05",
+      "colors": [
+       "#ff9e00",
+       "#ff006e"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Leave this frog game and begin a fresh app.",
+      "oled": "Start new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#222222",
+       "#888888"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "Neon beat frog: a pocket arcade game where a frog hops across a neon night river, with each hop timed to the beat. Version 2 is built with a combo multiplier that rewards consecutive on-beat hops. The next change will be built right away, using the answer picked here.",
+    "name": "neon-beat-frog",
+    "_secs": 11.0
+   },
+   "history_len": 6,
+   "t": 1796600064.35
+  }
+ ]
+}
