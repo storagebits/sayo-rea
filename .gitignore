@@ -1,0 +1,3 @@
+.venv/
+capture/webhid-tap.json
+__pycache__/
