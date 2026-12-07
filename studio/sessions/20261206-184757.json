@@ -972,6 +972,1100 @@
    },
    "history_len": 8,
    "t": 1796601088.17
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should change in version 3 next?",
+    "oled": "Change v3 next?",
+    "options": [
+     {
+      "label": "Add per-key sound effects",
+      "hint": "Each of the three keys plays its own distinct tone.",
+      "oled": "Sound per key",
+      "emoji": "\ud83d\udd0a",
+      "colors": [
+       "#ff6b3d",
+       "#2b2d42"
+      ]
+     },
+     {
+      "label": "Add a local high-score board",
+      "hint": "Best scores persist between sessions and show on screen.",
+      "oled": "High score board",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#ffd166",
+       "#1b1b2f"
+      ]
+     },
+     {
+      "label": "Add a timed challenge mode",
+      "hint": "A countdown runs; the knob sets how long you get.",
+      "oled": "Timed challenge",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#06d6a0",
+       "#073b4c"
+      ]
+     },
+     {
+      "label": "Switch to a neon retro look",
+      "hint": "Glowing grid visuals and synthwave colours throughout.",
+      "oled": "Neon retro look",
+      "emoji": "\ud83c\udf06",
+      "colors": [
+       "#ff00ff",
+       "#00e5ff"
+      ]
+     },
+     {
+      "label": "Make the knob change speed",
+      "hint": "Turning the knob speeds the game up or slows it down.",
+      "oled": "Knob sets speed",
+      "emoji": "\ud83c\udf9b\ufe0f",
+      "colors": [
+       "#8338ec",
+       "#3a86ff"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop version 3 and begin a fresh idea from scratch.",
+      "oled": "Start a new app",
+      "emoji": "\u2728",
+      "colors": [
+       "#f72585",
+       "#fca311"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "Version 3 of the 3-key macropad app is already built and has been seen by the user. The user controls it only with key 1 (F13), key 2 (F16), key 3 (F17), and the knob turning left (F18) or right (F19), with 1/2/3 and arrow keys as fallbacks. The next step is to pick one concrete change, which will be built immediately.",
+    "name": "macropad-app-v3",
+    "_secs": 7.2
+   },
+   "history_len": 0,
+   "t": 1796601425.83
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601435.56
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601435.63
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601435.73
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601435.9
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601436.04
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601436.17
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601436.6
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601436.73
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601436.8
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601436.98
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601437.05
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601437.26
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601437.42
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601437.51
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601437.61
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601437.69
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601437.85
+  },
+  {
+   "type": "page",
+   "page": 0,
+   "t": 1796601439.13
+  },
+  {
+   "type": "page",
+   "page": 1,
+   "t": 1796601439.65
+  },
+  {
+   "type": "pick",
+   "index": 3,
+   "page": 1,
+   "key": 1,
+   "label": "Switch to a neon retro look",
+   "how": "key",
+   "t": 1796601440.37
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which change should version 4 bring to the neon retro look?",
+    "oled": "V4: change what?",
+    "options": [
+     {
+      "label": "Chiptune blips per key",
+      "hint": "Each key press plays a short retro synth blip.",
+      "oled": "Chiptune blips",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#ff2bd6",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "CRT scanlines and flicker",
+      "hint": "Adds scanline overlay and a subtle screen flicker.",
+      "oled": "CRT scanlines",
+      "emoji": "\ud83d\udcfa",
+      "colors": [
+       "#39ff14",
+       "#0a0a0a"
+      ]
+     },
+     {
+      "label": "Neon trail on each press",
+      "hint": "Keys leave a fading glowing trail across the screen.",
+      "oled": "Neon trail",
+      "emoji": "\u2728",
+      "colors": [
+       "#ff6ec7",
+       "#7b2fff"
+      ]
+     },
+     {
+      "label": "Timed rounds with countdown",
+      "hint": "Adds a neon countdown bar that speeds up each round.",
+      "oled": "Timed rounds",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#ffd300",
+       "#ff003c"
+      ]
+     },
+     {
+      "label": "Combo multiplier glow",
+      "hint": "Consecutive correct presses brighten the neon and score more.",
+      "oled": "Combo glow",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff8c00",
+       "#ff00ff"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Discard this app and begin a fresh build from scratch.",
+      "oled": "New app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#00ffff",
+       "#111111"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A small retro arcade web app driven only by a 3-key macropad and a knob (F13/F16/F17 for keys, F18/F19 for knob left/right, with 1/2/3 and arrow keys as fallbacks). Version 3 already exists with a neon retro look. Version 4 will apply the single change the user picks, built immediately.",
+    "name": "neon-retro-arcade",
+    "_secs": 6.2
+   },
+   "history_len": 1,
+   "t": 1796601446.86
+  },
+  {
+   "type": "pick",
+   "index": 1,
+   "page": 0,
+   "key": 2,
+   "label": "CRT scanlines and flicker",
+   "how": "key",
+   "t": 1796601450.84
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 5 bring to the neon retro app next?",
+    "oled": "What next for v5?",
+    "options": [
+     {
+      "label": "Chiptune sound on every press",
+      "hint": "Each key and knob turn plays a retro arcade blip.",
+      "oled": "Chiptune blips",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#ff2bd6",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Score combos and best record",
+      "hint": "Chained correct presses build a combo multiplier and saved high score.",
+      "oled": "Combo + high score",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#ffd300",
+       "#ff2bd6"
+      ]
+     },
+     {
+      "label": "Colours pulse to a beat",
+      "hint": "Neon glow throbs in time with a steady tempo you can speed up.",
+      "oled": "Beat-pulsing glow",
+      "emoji": "\ud83d\udc93",
+      "colors": [
+       "#ff005c",
+       "#7b2cff"
+      ]
+     },
+     {
+      "label": "Phosphor green monochrome mode",
+      "hint": "Swap the palette to classic green-on-black terminal phosphor.",
+      "oled": "Green phosphor mode",
+      "emoji": "\ud83d\udfe2",
+      "colors": [
+       "#39ff14",
+       "#0a2a0a"
+      ]
+     },
+     {
+      "label": "Difficulty ramps up over time",
+      "hint": "Prompts get faster and more frequent the longer you play.",
+      "oled": "Speed ramps over time",
+      "emoji": "\ud83d\udcc8",
+      "colors": [
+       "#ff6a00",
+       "#ff2bd6"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Discard this app and begin a brand-new one from scratch.",
+      "oled": "Start new app",
+      "emoji": "\u2728",
+      "colors": [
+       "#00f0ff",
+       "#1a1a2e"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A small web app for a 3-key macropad with a knob, controlled by F13/F16/F17 (keys 1-3) and F18/F19 (knob left/right), with 1/2/3 and arrow keys as fallbacks, and F20 never used. Version 4 has a neon retro look with CRT scanlines and flicker. The next version will add one chosen change on top of that look, and it will be built immediately after the pick.",
+    "name": "neon-retro-crt",
+    "_secs": 7.0
+   },
+   "history_len": 2,
+   "t": 1796601458.15
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Chiptune sound on every press",
+   "how": "key",
+   "t": 1796601461.44
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 6 bring to the neon retro CRT app?",
+    "oled": "What next, v6?",
+    "options": [
+     {
+      "label": "Combo streak with glowing meter",
+      "hint": "Consecutive correct presses fill a neon bar that blazes brighter as the streak grows.",
+      "oled": "Combo x12 glow",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff2a6d",
+       "#ffb000"
+      ]
+     },
+     {
+      "label": "Boss sprite every tenth press",
+      "hint": "Every tenth press summons a pixel boss that flickers and shakes before it falls.",
+      "oled": "Boss on press 10",
+      "emoji": "\ud83d\udc7e",
+      "colors": [
+       "#7cff00",
+       "#ff00ff"
+      ]
+     },
+     {
+      "label": "Synthwave palette per level",
+      "hint": "Each level swaps to a new sunset gradient with a retro grid horizon.",
+      "oled": "New sunset grid",
+      "emoji": "\ud83c\udf07",
+      "colors": [
+       "#ff6ec7",
+       "#1b0a3c"
+      ]
+     },
+     {
+      "label": "Hard mode with fading grid",
+      "hint": "The grid dims and the target window shrinks as you climb levels.",
+      "oled": "Hard: grid fades",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#00e5ff",
+       "#0d0221"
+      ]
+     },
+     {
+      "label": "Arcade coin sound on knob",
+      "hint": "Each knob turn plays a bright coin chime layered over the chiptune.",
+      "oled": "Coin chime on knob",
+      "emoji": "\ud83e\ude99",
+      "colors": [
+       "#ffd700",
+       "#2b2d42"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this neon CRT build and begin a fresh app from scratch.",
+      "oled": "New app from zero",
+      "emoji": "\u2728",
+      "colors": [
+       "#ffffff",
+       "#000000"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro web app controlled only by a 3-key macropad and a knob, with a CRT scanline and flicker look and a chiptune sound on every press. It reads keys F13/F16/F17 (keys 1-3) and F18/F19 (knob left/right), plus 1/2/3 and arrow keys as fallbacks, and never uses F20. Version 6 will add the change the user picks next, and it will be built right away.",
+    "name": "neon-crt-chiptune-pad",
+    "_secs": 7.1
+   },
+   "history_len": 3,
+   "t": 1796601468.79
+  },
+  {
+   "type": "pick",
+   "index": 2,
+   "page": 0,
+   "key": 3,
+   "label": "Synthwave palette per level",
+   "how": "key",
+   "t": 1796601474.58
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 7 of the neon retro CRT app change next?",
+    "oled": "Next: what changes?",
+    "options": [
+     {
+      "label": "Level-up chiptune fanfare with screen burst",
+      "hint": "Each cleared level plays a jingle and flashes the CRT.",
+      "oled": "Level fanfare",
+      "emoji": "\ud83c\udfba",
+      "colors": [
+       "#ff2a6d",
+       "#05d9e8"
+      ]
+     },
+     {
+      "label": "Synthwave sunset horizon behind play",
+      "hint": "A striped sun sets over a scrolling neon grid.",
+      "oled": "Sunset horizon",
+      "emoji": "\ud83c\udf05",
+      "colors": [
+       "#ff6c11",
+       "#7b2ff7"
+      ]
+     },
+     {
+      "label": "VHS tracking glitches and chroma shift",
+      "hint": "Rare tape glitches tear the picture and split colours.",
+      "oled": "VHS glitch",
+      "emoji": "\ud83d\udcfc",
+      "colors": [
+       "#00f5d4",
+       "#f15bb5"
+      ]
+     },
+     {
+      "label": "Pixel confetti burst on combos",
+      "hint": "Chaining presses throws neon pixel confetti across the screen.",
+      "oled": "Confetti combos",
+      "emoji": "\ud83c\udf89",
+      "colors": [
+       "#fee440",
+       "#9b5de5"
+      ]
+     },
+     {
+      "label": "Tempo rises with every level",
+      "hint": "Chiptune gets faster and the knob turns more sensitive.",
+      "oled": "Faster each lvl",
+      "emoji": "\u23e9",
+      "colors": [
+       "#00bbf9",
+       "#ff006e"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this neon CRT build and begin a fresh app idea.",
+      "oled": "Start a new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#1a1a2e",
+       "#e94560"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A small neon retro web app controlled only by a 3-key macropad and a knob (keys 1/2/3, knob left/right, with ArrowLeft/ArrowRight as fallback). It has a CRT look with scanlines and flicker, plays a chiptune sound on every press, and changes its synthwave palette per level. Version 7 will add one concrete change chosen by the user, and it will be built immediately.",
+    "name": "neon-retro-crt",
+    "_secs": 9.8
+   },
+   "history_len": 4,
+   "t": 1796601484.62
+  },
+  {
+   "type": "pick",
+   "index": 1,
+   "page": 0,
+   "key": 2,
+   "label": "Synthwave sunset horizon behind play",
+   "how": "knob press (surprise me)",
+   "t": 1796601487.09
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 8 change next?",
+    "oled": "Next change in v8?",
+    "options": [
+     {
+      "label": "Boss every five levels",
+      "hint": "A neon boss arrives every fifth level, with its own theme.",
+      "oled": "Boss every 5 lvl",
+      "emoji": "\ud83d\udc7e",
+      "colors": [
+       "#ff2a6d",
+       "#7b2ff7"
+      ]
+     },
+     {
+      "label": "Beat-synced spawns",
+      "hint": "Obstacles drop exactly on the chiptune beat, so timing feels musical.",
+      "oled": "Beat spawns",
+      "emoji": "\ud83e\udd41",
+      "colors": [
+       "#05d9e8",
+       "#ff2a6d"
+      ]
+     },
+     {
+      "label": "Ghost of your best run",
+      "hint": "Your best run races along as a translucent ghost you can beat.",
+      "oled": "Ghost replay",
+      "emoji": "\ud83d\udc7b",
+      "colors": [
+       "#01ffc3",
+       "#1b0b3a"
+      ]
+     },
+     {
+      "label": "Grid warp on knob turn",
+      "hint": "The floor grid bends and ripples each time the knob turns.",
+      "oled": "Grid warp",
+      "emoji": "\ud83c\udf00",
+      "colors": [
+       "#ff9f1c",
+       "#2d00f7"
+      ]
+     },
+     {
+      "label": "VHS tape title intro",
+      "hint": "A tracking-glitch title card plays before each run starts.",
+      "oled": "Tape intro",
+      "emoji": "\ud83d\udcfc",
+      "colors": [
+       "#f72585",
+       "#4cc9f0"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Set this neon CRT app aside and begin something entirely new.",
+      "oled": "New app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#ffd60a",
+       "#000814"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro synthwave arcade app controlled by a 3-key macropad and knob, with CRT scanlines and flicker, chiptune sound on every press, a per-level synthwave palette, and a sunset horizon behind play. It is at version 7 and whichever change you pick will be built right away. Keys 1-3 and the knob (ArrowLeft/ArrowRight) are the only controls.",
+    "name": "neon-crt-synthwave",
+    "_secs": 10.6
+   },
+   "history_len": 5,
+   "t": 1796601497.96
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Boss every five levels",
+   "how": "key",
+   "t": 1796601503.05
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 9 change next?",
+    "oled": "V9: change next?",
+    "options": [
+     {
+      "label": "Power-up pickups",
+      "hint": "Collectible boosts that briefly slow time or grant a shield.",
+      "oled": "POWER-UPS",
+      "emoji": "\u26a1",
+      "colors": [
+       "#ff2bd6",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Combo multiplier meter",
+      "hint": "Consecutive correct presses fill a neon meter that multiplies points.",
+      "oled": "COMBO METER",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff6a00",
+       "#ffd400"
+      ]
+     },
+     {
+      "label": "Ghost replay of best run",
+      "hint": "Your fastest previous run plays back as a translucent ghost.",
+      "oled": "GHOST REPLAY",
+      "emoji": "\ud83d\udc7b",
+      "colors": [
+       "#7a5cff",
+       "#c9b8ff"
+      ]
+     },
+     {
+      "label": "Hard mode speed ramp",
+      "hint": "Levels speed up faster, with a harder difficulty toggle.",
+      "oled": "HARD RAMP",
+      "emoji": "\ud83c\udf00",
+      "colors": [
+       "#ff1f4b",
+       "#3a0a1f"
+      ]
+     },
+     {
+      "label": "Bass drop on boss hits",
+      "hint": "Each boss hit triggers a deep, chunky chiptune bass drop.",
+      "oled": "BASS DROP",
+      "emoji": "\ud83e\udd41",
+      "colors": [
+       "#00ff9c",
+       "#0a2a1f"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Set this neon CRT app aside and begin a fresh build.",
+      "oled": "NEW APP",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#1a1a2e",
+       "#e0e0ff"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro CRT app with scanlines and flicker, chiptune sound on every press, a per-level synthwave palette, and a synthwave sunset horizon behind play. Every fifth level is a boss fight. Controls are three keys plus a knob (F13/F16/F17, F18/F19), with 1/2/3 and arrow keys as fallbacks; F20 is never used. The next version will add whichever change the user picks.",
+    "name": "neon-retro-crt",
+    "_secs": 7.1
+   },
+   "history_len": 6,
+   "t": 1796601510.4
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Power-up pickups",
+   "how": "key",
+   "t": 1796601707.89
+  },
+  {
+   "type": "question",
+   "q": {
+    "name": "neon-retro-crt",
+    "question": "What should version 10 change next?",
+    "oled": "V10 change next?",
+    "options": [
+     {
+      "label": "Combo multiplier meter",
+      "hint": "Chain quick presses to multiply points, shown on a neon meter.",
+      "oled": "Combo x2 meter",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff2bd6",
+       "#00f0ff"
+      ]
+     },
+     {
+      "label": "Ghost of your best run",
+      "hint": "Race a glowing replay of your previous best run.",
+      "oled": "Ghost best run",
+      "emoji": "\ud83d\udc7b",
+      "colors": [
+       "#00f0ff",
+       "#7b2cff"
+      ]
+     },
+     {
+      "label": "Escalating wave formations",
+      "hint": "Enemies arrive in harder synth-wave formations each level.",
+      "oled": "Synth wave packs",
+      "emoji": "\ud83c\udf0a",
+      "colors": [
+       "#ff8c00",
+       "#ff2bd6"
+      ]
+     },
+     {
+      "label": "Top-ten arcade leaderboard",
+      "hint": "Scroll a CRT high-score table with the knob, no typing.",
+      "oled": "Top-ten board",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#ffe600",
+       "#ff2bd6"
+      ]
+     },
+     {
+      "label": "Looping synthwave soundtrack",
+      "hint": "Replace chiptune with a looping synthwave track per level.",
+      "oled": "Level soundtrack",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#7b2cff",
+       "#39ff14"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Set this neon retro app aside and build something fresh.",
+      "oled": "Start new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#39ff14",
+       "#0a0a2a"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro CRT web app with scanlines and flicker, chiptune sound on every press, and a synthwave palette that changes per level with a sunset horizon behind play. Bosses appear every five levels and power-up pickups are in place as of version 9. Controls are the 3-key macropad (F13/F16/F17), the knob (F18 left, F19 right), or keys 1/2/3 and arrows. Version 10 will add whatever the user picks now.",
+    "_secs": 8.8
+   },
+   "history_len": 7,
+   "t": 1796601716.93
+  },
+  {
+   "type": "pick",
+   "index": 2,
+   "page": 0,
+   "key": 3,
+   "label": "Escalating wave formations",
+   "how": "key",
+   "t": 1796601733.19
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "Which change should version 11 bring to the neon retro CRT shooter?",
+    "oled": "V11: next change?",
+    "options": [
+     {
+      "label": "Combo multiplier with glow",
+      "hint": "Consecutive hits raise a score multiplier shown as a glowing neon badge.",
+      "oled": "Combo x2 x3 x4",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff2e88",
+       "#ffd400"
+      ]
+     },
+     {
+      "label": "Screen shake and hit flash",
+      "hint": "Explosions shake the CRT frame and flash the screen on each kill.",
+      "oled": "Shake + hit flash",
+      "emoji": "\ud83d\udca5",
+      "colors": [
+       "#ff4d00",
+       "#ffffff"
+      ]
+     },
+     {
+      "label": "Rising music tempo per level",
+      "hint": "The chiptune loop speeds up and layers an extra voice as levels climb.",
+      "oled": "Tempo climbs/level",
+      "emoji": "\ud83c\udfb5",
+      "colors": [
+       "#00e5ff",
+       "#b400ff"
+      ]
+     },
+     {
+      "label": "Slow-motion knob power-up",
+      "hint": "A new pickup briefly slows every enemy and bullet for a few seconds.",
+      "oled": "Slow-mo pickup",
+      "emoji": "\ud83d\udc22",
+      "colors": [
+       "#39ff14",
+       "#0a0f2c"
+      ]
+     },
+     {
+      "label": "Boss weak points and phases",
+      "hint": "Bosses reveal glowing weak spots and change attack pattern at half health.",
+      "oled": "Boss weak spots",
+      "emoji": "\ud83c\udfaf",
+      "colors": [
+       "#ff00ff",
+       "#1a0033"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this neon shooter and begin a fresh app from scratch.",
+      "oled": "Start new app",
+      "emoji": "\u2728",
+      "colors": [
+       "#f5f5f5",
+       "#222222"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro CRT shooter played with a 3-key macropad and knob (F13/F16/F17 for keys, F18/F19 to steer; F20 reserved). It has CRT scanlines and flicker, chiptune sound on every press, a synthwave palette that changes per level with a sunset horizon behind play, a boss every five levels, power-up pickups, and escalating wave formations. Version 11 will add the single change the player picks, built immediately.",
+    "name": "neon-crt-shooter",
+    "_secs": 7.3
+   },
+   "history_len": 8,
+   "t": 1796601740.71
+  },
+  {
+   "type": "pick",
+   "index": 2,
+   "page": 0,
+   "key": 3,
+   "label": "Rising music tempo per level",
+   "how": "key",
+   "t": 1796601744.91
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 12 of the neon CRT shooter change next?",
+    "oled": "v12: next change?",
+    "options": [
+     {
+      "label": "Glowing combo multiplier",
+      "hint": "Consecutive hits build a multiplier meter that glows brighter as it climbs.",
+      "oled": "Combo x2 x3 glow",
+      "emoji": "\ud83d\udd25",
+      "colors": [
+       "#ff2e88",
+       "#ffd400"
+      ]
+     },
+     {
+      "label": "Screen shake and sparks",
+      "hint": "Each hit or boss blast shakes the screen and throws neon sparks.",
+      "oled": "Shake + sparks",
+      "emoji": "\ud83d\udca5",
+      "colors": [
+       "#00f0ff",
+       "#ff5e00"
+      ]
+     },
+     {
+      "label": "Local high-score board",
+      "hint": "Keeps the top five scores with initials chosen by the knob.",
+      "oled": "Top 5 scores",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#39ff14",
+       "#0a0a2a"
+      ]
+     },
+     {
+      "label": "Bass drop on boss entry",
+      "hint": "A deep synth bass drop plays the moment each boss appears.",
+      "oled": "Boss bass drop",
+      "emoji": "\ud83d\udd0a",
+      "colors": [
+       "#7b2cff",
+       "#ff2e88"
+      ]
+     },
+     {
+      "label": "Phosphor green monochrome",
+      "hint": "Swaps the neon palette for a green phosphor terminal look.",
+      "oled": "Green phosphor",
+      "emoji": "\ud83d\udfe9",
+      "colors": [
+       "#33ff66",
+       "#001a00"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this shooter and begin a fresh app from scratch.",
+      "oled": "New app",
+      "emoji": "\u2728",
+      "colors": [
+       "#ffffff",
+       "#222244"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro CRT shooter controlled by a 3-key macropad and knob (keys 1-3 fire/act, knob turns left/right to move), with CRT scanlines and flicker, chiptune sound, per-level synthwave palettes, a sunset horizon, bosses every five levels, power-up pickups, escalating wave formations, and music tempo that rises per level. Version 12 will apply the single change picked by the user.",
+    "name": "neon-crt-shooter",
+    "_secs": 7.3
+   },
+   "history_len": 9,
+   "t": 1796601752.49
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Glowing combo multiplier",
+   "how": "knob press (surprise me)",
+   "t": 1796601753.96
+  },
+  {
+   "type": "pick",
+   "index": 0,
+   "page": 0,
+   "key": 1,
+   "label": "Glowing combo multiplier",
+   "how": "knob press (surprise me)",
+   "t": 1796601754.2
+  },
+  {
+   "type": "question",
+   "q": {
+    "question": "What should version 13 change next?",
+    "oled": "V13: change next?",
+    "options": [
+     {
+      "label": "Screen shake and sparks",
+      "hint": "Hits jolt the CRT screen and spray neon sparks from kills.",
+      "oled": "Shake+sparks",
+      "emoji": "\ud83d\udca5",
+      "colors": [
+       "#ff2e88",
+       "#ffd300"
+      ]
+     },
+     {
+      "label": "Bullet-time at peak combo",
+      "hint": "Time slows briefly when your combo multiplier reaches its top.",
+      "oled": "Bullet-time x5",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#00f0ff",
+       "#7b2dff"
+      ]
+     },
+     {
+      "label": "Phosphor afterglow trails",
+      "hint": "Every sprite leaves a fading green-cyan glow trail behind it.",
+      "oled": "Afterglow trails",
+      "emoji": "\u2604\ufe0f",
+      "colors": [
+       "#39ff14",
+       "#00ffd5"
+      ]
+     },
+     {
+      "label": "Neon high-score board",
+      "hint": "Top five scores glow in the corner, saved on this device.",
+      "oled": "Top 5 high score",
+      "emoji": "\ud83c\udfc6",
+      "colors": [
+       "#ffe600",
+       "#ff00aa"
+      ]
+     },
+     {
+      "label": "Kamikaze diving enemies",
+      "hint": "Some invaders break formation and dive straight at the ship.",
+      "oled": "Diving enemies",
+      "emoji": "\ud83d\udef8",
+      "colors": [
+       "#ff3b3b",
+       "#2a0040"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this neon CRT shooter and begin a fresh app from scratch.",
+      "oled": "New app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#0d0d0d",
+       "#f5f5f5"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "The neon retro CRT shooter is at version 12: CRT scanlines and flicker, chiptune sound on each press, synthwave palettes per level with a sunset horizon, bosses every five levels, power-up pickups, escalating wave formations, rising music tempo, and a glowing combo multiplier. The 3-key pad (or 1/2/3 and arrows) fires and moves, and the next version will be built immediately from the chosen change. Note: the \"Glowing combo multiplier\" answer was recorded twice for version 12, so this is probably a duplicate entry and was not re-offered.",
+    "name": "neon-crt-shooter",
+    "_secs": 8.3
+   },
+   "history_len": 11,
+   "t": 1796601762.74
+  },
+  {
+   "type": "question",
+   "q": {
+    "name": "neon-crt-shooter",
+    "question": "What should version 13 change next?",
+    "oled": "What next for v13?",
+    "options": [
+     {
+      "label": "Phosphor afterglow trails",
+      "hint": "Shots leave fading green phosphor trails on the CRT.",
+      "oled": "Phosphor trails",
+      "emoji": "\ud83d\udfe2",
+      "colors": [
+       "#00ff9c",
+       "#003322"
+      ]
+     },
+     {
+      "label": "Screen shake on every hit",
+      "hint": "The whole CRT jolts when you hit or get hit.",
+      "oled": "Screen shake",
+      "emoji": "\ud83d\udca5",
+      "colors": [
+       "#ff2e88",
+       "#ffb000"
+      ]
+     },
+     {
+      "label": "Bullet time on knob spin",
+      "hint": "Spinning the knob fast slows enemies and bullets briefly.",
+      "oled": "Bullet time",
+      "emoji": "\u23f1\ufe0f",
+      "colors": [
+       "#00e5ff",
+       "#1a0033"
+      ]
+     },
+     {
+      "label": "Parallax neon starfield",
+      "hint": "Layered stars drift behind the play field at different speeds.",
+      "oled": "Parallax stars",
+      "emoji": "\u2728",
+      "colors": [
+       "#7b2cff",
+       "#0b0020"
+      ]
+     },
+     {
+      "label": "Arcade initials with the knob",
+      "hint": "High-score entry: turn the knob to pick letters, press keys to confirm.",
+      "oled": "Knob initials",
+      "emoji": "\ud83d\udd79\ufe0f",
+      "colors": [
+       "#ffe600",
+       "#222222"
+      ]
+     },
+     {
+      "label": "Start a new app",
+      "hint": "Drop this build and begin a fresh app from scratch.",
+      "oled": "Start new app",
+      "emoji": "\ud83c\udd95",
+      "colors": [
+       "#ff6b00",
+       "#101010"
+      ]
+     }
+    ],
+    "ready": true,
+    "spec": "A neon retro CRT shooter for a 3-key macropad plus knob: keys 1/2/3 and knob left/right (F13, F16, F17, F18, F19; also 1/2/3 and arrows on the keyboard). It has CRT scanlines and flicker, chiptune sound on each press, per-level synthwave palettes with a sunset horizon, bosses every five levels, power-up pickups, escalating wave formations, rising music tempo, and a glowing combo multiplier. Version 13 will add the change picked here.",
+    "_secs": 10.1
+   },
+   "history_len": 10,
+   "t": 1796601764.3
   }
  ]
 }

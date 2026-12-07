@@ -101,7 +101,7 @@ REBUILD_PROMPT = """Change the app in index.html: {change}
 Keep everything else working. Same constraints as before. Edit, do not rewrite the whole file.
 Answer with one line saying what changed."""
 
-state = {"phase": "idle", "version": 0, "project": None, "session": None, "log": [], "error": None, "rec": None}
+state = {"phase": "idle", "version": 0, "project": None, "session": None, "log": [], "error": None, "rec": None, "history": []}
 
 
 def device(lines=None, light=None):
@@ -241,6 +241,7 @@ class H(BaseHTTPRequestHandler):
         try:
             if self.path == "/api/ask":
                 history = body.get("history", [])
+                state["history"] = history
                 f = ask_future(history, state["version"])
                 if not f.done():
                     device(["Claude is thinking", "", "", ""], "think")
@@ -264,12 +265,13 @@ class H(BaseHTTPRequestHandler):
             if self.path == "/api/build":
                 if state["phase"] == "building":
                     return self._send(409, {"error": "already building"})
+                state["history"] = body.get("history", [])
                 record({"type": "build", "change": body.get("change"), "spec": body.get("spec")})
                 threading.Thread(target=build, daemon=True, args=(
                     body.get("history", []), body.get("spec", ""), body.get("name", "app"), body.get("change"))).start()
                 return self._send(200, {"ok": True})
             if self.path == "/api/reset":
-                state.update(phase="idle", version=0, project=None, session=None, log=[], error=None, rec=None)
+                state.update(phase="idle", version=0, project=None, session=None, log=[], error=None, rec=None, history=[])
                 return self._send(200, {"ok": True})
         except Exception as e:
             device(["ERROR", str(e)[:20], "", ""], "error")

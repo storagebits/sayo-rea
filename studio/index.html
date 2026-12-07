@@ -75,7 +75,7 @@
   .toast.on { opacity:1; }
   .play .stage { outline:4px solid #2fe07a; outline-offset:-4px; }
   .play .dock { opacity:.35; }
-  .replay-badge { position:fixed; right:14px; top:10px; font-size:11px; letter-spacing:.14em; color:#ff5d5d; z-index:9; display:none; }
+  .replay-badge { position:fixed; right:16px; bottom:12px; font-size:11px; letter-spacing:.14em; color:#ff5d5d; z-index:9; display:none; }
   .replay .replay-badge { display:block; }
 </style>
 </head>
@@ -266,6 +266,12 @@ async function replay(id) {
 
 oled(["3-KEY STUDIO", "press any key", "to start", ""]); setMode("start");
 if (REPLAY) replay(REPLAY);
+else api("/api/state").then(s => {  // a reload picks up where the server is, instead of starting over
+  if (!s.version) return;
+  history = s.history || []; trail();
+  shown(s.log[s.log.length - 1], "/app/index.html?v=" + s.version);
+  $("q").textContent = `Back on v${s.version}: press any key for what to change next.`;
+});
 </script>
 </body>
 </html>
