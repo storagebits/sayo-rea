@@ -1,6 +1,6 @@
-# Taking apart a 3-key macropad with usb-rea, on a Mac, then building apps with it
+# 3-Key Studio: create apps and games with AI, three keys and a knob
 
-**Part one** takes the device apart. **[Part two](#part-two-building-an-app-with-three-keys-and-a-knob)** uses what we learnt to build web apps with nothing but its three keys and its knob.
+The idea: a new way to create apps and games with AI, from a tiny device with a few keys. Claude asks, three keys answer, Claude Code builds, and you play with the same keys. **Part one** teaches the macropad to talk (usb-rea, a WebHID tap, a checksum). **[Part two](#part-two-building-an-app-with-three-keys-and-a-knob)** is the studio.
 
 ![SayoDevice O3C: three Hall-effect keys, a knob and a small OLED screen](img/device.jpg)
 
@@ -10,11 +10,9 @@ I have a SayoDevice O3C on my desk: three magnetic (Hall-effect) keys, a metal k
 
 Here is what came out.
 
-## Problem one: there is no usbmon on a Mac
+## Listening to the web page instead of the bus
 
-usb-rea reads captures from **usbmon** (Linux) or **USBPcap** (Windows). An Apple Silicon Mac has neither.
-
-But the vendor app is a web page, and a web page talks to the device over **WebHID**. So instead of sniffing the bus, we sniff the page: [`tools/webhid-tap.js`](tools/webhid-tap.js) wraps `HIDDevice.prototype.sendReport` and friends, plus the `inputreport` events, and logs every report with a timestamp. `__tap.mark("brightness 75")` brackets each action, like `usb-rea mark` does.
+usb-rea reads captures from **usbmon** (Linux) or **USBPcap** (Windows), and neither was set up on the Mac I had at hand. But the vendor app is a web page, and a web page talks to the device over **WebHID**. So instead of sniffing the bus, we listen to the page: [`tools/webhid-tap.js`](tools/webhid-tap.js) wraps `HIDDevice.prototype.sendReport` and friends, plus the `inputreport` events, and logs every report with a timestamp. `__tap.mark("brightness 75")` brackets each action, like `usb-rea mark` does.
 
 Then [`tools/tap2pcap.py`](tools/tap2pcap.py) writes those reports as a real usbmon pcap (`LINKTYPE_USB_LINUX_MMAPPED`): output reports become interrupt OUT transfers, input reports interrupt IN completions, report ID first as on the wire. It also writes the HID report descriptor in as a `GET_DESCRIPTOR` transfer, so usb-rea can name each report. Endpoint numbers and addresses are made up; bytes, order and timing are real.
 
